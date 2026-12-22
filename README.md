@@ -1,4 +1,4 @@
-# Computer-Networking-Fundamentals-at-SoftUni
+# Computer-Networking-Fundamentals
 The course lasts three months starts Oct.2023. Mainly covers themes for small and medium networks with switches and routers.
 ## Articles in this course are:
 - OSI layers, IP Addresses, IPv4, MAC Addresses, ARP table,  Host-to-Host Communication 
